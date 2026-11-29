@@ -20,7 +20,7 @@
 DEVICE_PATH := device/sony/pdx206
 
 # Display
-TARGET_SCREEN_DENSITY := 420
+TARGET_SCREEN_DENSITY := 360
 
 BOARD_KERNEL_CMDLINE += buildproduct=pdx206
 TARGET_KERNEL_CONFIG := pdx206_defconfig
