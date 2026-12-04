@@ -48,3 +48,7 @@ PRODUCT_COPY_FILES += \
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/sony/pdx206/pdx206-vendor.mk)
+
+# Sony product name, as on stock (read by nv_updater)
+PRODUCT_PROPERTY_OVERRIDES += \
+    vendor.somc.syscore.product.name=pdx206
