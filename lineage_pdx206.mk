@@ -24,6 +24,11 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Cromite webview on microG builds (WITH_GMS=true; RR sets it for FOSS builds in the line above)
+ifeq ($(WITH_GMS),true)
+$(call inherit-product-if-exists, vendor/cromite/config.mk)
+endif
+
 IS_PHONE := true
 
 PRODUCT_NAME := lineage_pdx206
