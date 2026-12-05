@@ -52,3 +52,10 @@ $(call inherit-product, vendor/sony/pdx206/pdx206-vendor.mk)
 # Sony product name, as on stock (read by nv_updater)
 PRODUCT_PROPERTY_OVERRIDES += \
     vendor.somc.syscore.product.name=pdx206
+
+# XperiaParts charge profile: FG aging profiles 0 (4400 mV) .. 5 (4200 mV)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/batt_aging_level \
+    ro.vendor.xperiaparts.aging.min=5 \
+    ro.vendor.xperiaparts.aging.max_mv=4400 \
+    ro.vendor.xperiaparts.aging.min_mv=4200
