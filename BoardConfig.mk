@@ -40,3 +40,7 @@ TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
 # Inherit from the proprietary version
 -include vendor/sony/pdx206/BoardConfigVendor.mk
 
+
+# Recovery at the stock density bucket (stock 420 dpi; Android itself runs lower, which made
+# recovery small)
+TARGET_RECOVERY_DENSITY := xxhdpi
