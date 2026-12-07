@@ -58,4 +58,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/batt_aging_level \
     ro.vendor.xperiaparts.aging.min=5 \
     ro.vendor.xperiaparts.aging.max_mv=4400 \
-    ro.vendor.xperiaparts.aging.min_mv=4200
+    ro.vendor.xperiaparts.aging.min_mv=4200 \
+    ro.vendor.xperiaparts.stock_density=420
