@@ -60,4 +60,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.xperiaparts.aging.max_mv=4400 \
     ro.vendor.xperiaparts.aging.min_mv=4200 \
     ro.vendor.xperiaparts.stock_density=420 \
-    ro.vendor.xperiaparts.extra_densities=320,360
+    ro.vendor.xperiaparts.extra_densities=320,360 \
+    ro.vendor.recovery.usb.vid=0x0FCE \
+    ro.vendor.recovery.usb.adb.pid=0x320D
