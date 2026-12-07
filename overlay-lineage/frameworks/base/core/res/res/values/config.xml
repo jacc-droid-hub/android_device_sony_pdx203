@@ -9,4 +9,7 @@
          keep these the same as the lineage-sdk overlay -->
     <integer name="config_deviceHardwareKeys">104</integer>
     <integer name="config_deviceHardwareWakeKeys">104</integer>
+    <!-- No button backlight: the assistant key would otherwise make Lineage's Buttons screen
+         offer a Button backlight setting that does nothing -->
+    <integer name="config_buttonBrightnessSettingDefault">0</integer>
 </resources>
