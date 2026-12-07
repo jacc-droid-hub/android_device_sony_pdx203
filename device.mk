@@ -59,4 +59,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.xperiaparts.aging.min=5 \
     ro.vendor.xperiaparts.aging.max_mv=4400 \
     ro.vendor.xperiaparts.aging.min_mv=4200 \
-    ro.vendor.xperiaparts.stock_density=420
+    ro.vendor.xperiaparts.stock_density=420 \
+    ro.vendor.xperiaparts.extra_densities=320,360

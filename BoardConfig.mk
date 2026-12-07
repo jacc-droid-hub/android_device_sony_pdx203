@@ -19,8 +19,9 @@
 
 DEVICE_PATH := device/sony/pdx206
 
-# Display
-TARGET_SCREEN_DENSITY := 360
+# Display: 336 dpi, about the XZ2C's physical UI size at 360 (this 6.1" 2520x1080 panel is
+# ~449 ppi, the XZ2C's ~483); XperiaParts also offers 320 and 360
+TARGET_SCREEN_DENSITY := 336
 
 BOARD_KERNEL_CMDLINE += buildproduct=pdx206
 TARGET_KERNEL_CONFIG := pdx206_defconfig
