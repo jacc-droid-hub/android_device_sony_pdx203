@@ -17,14 +17,14 @@
 # Inherit from sony edo-common
 -include device/sony/edo-common/BoardConfigCommon.mk
 
-DEVICE_PATH := device/sony/pdx206
+DEVICE_PATH := device/sony/pdx203
 
-# Display: 336 dpi, about the XZ2C's physical UI size at 360 (this 6.1" 2520x1080 panel is
-# ~449 ppi, the XZ2C's ~483); XperiaParts also offers 320 and 360
-TARGET_SCREEN_DENSITY := 336
+# Display: 320 dpi, the same physical UI size as the XA2 at 320 and the XZ2C at 360 (about
+# 0.75 x ppi). The 6.5" 4K panel runs at 1096x2560 (~428 ppi) by default, as on stock (420).
+TARGET_SCREEN_DENSITY := 320
 
-BOARD_KERNEL_CMDLINE += buildproduct=pdx206
-TARGET_KERNEL_CONFIG := pdx206_defconfig
+BOARD_KERNEL_CMDLINE += buildproduct=pdx203
+TARGET_KERNEL_CONFIG := pdx203_defconfig
 
 BOARD_MKBOOTIMG_ARGS += --base $(BOARD_KERNEL_BASE)
 BOARD_MKBOOTIMG_ARGS += --pagesize $(BOARD_KERNEL_PAGESIZE)
@@ -35,11 +35,8 @@ BOARD_MKBOOTIMG_ARGS += --second_offset $(BOARD_KERNEL_SECOND_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
-# Props
-TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
-
 # Inherit from the proprietary version
--include vendor/sony/pdx206/BoardConfigVendor.mk
+-include vendor/sony/pdx203/BoardConfigVendor.mk
 
 
 # Recovery at the stock density bucket (stock 420 dpi; Android itself runs lower, which made

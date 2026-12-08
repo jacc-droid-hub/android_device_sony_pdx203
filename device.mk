@@ -26,8 +26,8 @@
 $(call inherit-product, device/sony/edo-common/edo.mk)
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 2520
-TARGET_SCREEN_WIDTH := 1080
+TARGET_SCREEN_HEIGHT := 2560
+TARGET_SCREEN_WIDTH := 1440
 
 # Device uses high-density artwork where available
 PRODUCT_AAPT_CONFIG := normal
@@ -47,11 +47,11 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
 
 # Inherit from vendor blobs
-$(call inherit-product, vendor/sony/pdx206/pdx206-vendor.mk)
+$(call inherit-product, vendor/sony/pdx203/pdx203-vendor.mk)
 
 # Sony product name, as on stock (read by nv_updater)
 PRODUCT_PROPERTY_OVERRIDES += \
-    vendor.somc.syscore.product.name=pdx206
+    vendor.somc.syscore.product.name=pdx203
 
 # XperiaParts charge profile: FG aging profiles 0 (4400 mV) .. 5 (4200 mV)
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -60,7 +60,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.xperiaparts.aging.max_mv=4400 \
     ro.vendor.xperiaparts.aging.min_mv=4200 \
     ro.vendor.xperiaparts.stock_density=420 \
-    ro.vendor.xperiaparts.extra_densities=320,360 \
+    ro.vendor.xperiaparts.extra_densities=300,340 \
     ro.vendor.recovery.usb.vid=0x0FCE \
     ro.vendor.recovery.usb.adb.pid=0x320D \
     ro.vendor.usb.pid_suffix=20D

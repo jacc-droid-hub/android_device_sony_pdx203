@@ -15,7 +15,7 @@ fi
 set -e
 
 # Required!
-export DEVICE=pdx206
+export DEVICE=pdx203
 export DEVICE_COMMON=edo-common
 export VENDOR=sony
 
