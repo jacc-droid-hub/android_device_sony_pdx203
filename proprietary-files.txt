@@ -1,9 +1,9 @@
 # Stock package version: Sony/XQ-AT51/XQ-AT51:10/58.0.A.3.214/058000A003021402854466984:user/release-keys
 
-# ACDB
-vendor/etc/acdbdata/Sony_edo_Handset_cal.acdb
-vendor/etc/acdbdata/Sony_edo_Headset_cal.acdb
-vendor/etc/acdbdata/Sony_edo_Speaker_cal.acdb
+# ACDB (Sony_edo_Handset_cal.acdb, Sony_edo_Headset_cal.acdb, Sony_edo_Speaker_cal.acdb from XQ-AT42 58.0.A.4.531)
+vendor/etc/acdbdata/Sony_edo_Handset_cal.acdb|028008b135f05c994257d5839175f9342cea7f71
+vendor/etc/acdbdata/Sony_edo_Headset_cal.acdb|949be2c802a29a0c775560b3da63a77eb7573112
+vendor/etc/acdbdata/Sony_edo_Speaker_cal.acdb|b6bdcc63ab9ef362c428207d7155acec5bcecde1
 
 # Audio FX Modules
 vendor/etc/sony_effect/znr_44k_ComboCam.tbl
@@ -22,7 +22,7 @@ vendor/etc/sony_effect/znr_48k_WideCam.tbl
 vendor/etc/sony_effect/znr_48k_defaultCam.tbl
 vendor/etc/sony_effect/znr_parameter.xml
 
-# Camera data
+# Camera data (supported.dat from XQ-AT42 58.0.A.4.531)
 vendor/camera/EIGER_0_EEPROM_FW_DATA_1_0x165c1010.dat
 vendor/camera/EIGER_0_EEPROM_FW_DATA_1_0x165c4070.dat
 vendor/camera/EIGER_0_EEPROM_FW_DATA_2_0x165c1010.dat
@@ -626,7 +626,7 @@ vendor/camera/optical_axis.dat
 vendor/camera/optical_zoom.dat
 vendor/camera/snapshot.dat
 vendor/camera/streaming.dat
-vendor/camera/supported.dat
+vendor/camera/supported.dat|83f6b86d361200dc0b7bd9353e4c684803e207ae
 vendor/camera/version.dat
 vendor/lib64/camera/com.sony.sensormodule.eiger_imx363.bin
 vendor/lib64/camera/com.sony.sensormodule.eiger_imx557.bin
@@ -647,43 +647,43 @@ vendor/etc/sensors/config/kona_lsm6dsm_0_somc_product.json
 # Thermal configs
 vendor/etc/change.cfg
 
-# Thermal engine
-vendor/etc/thermal-engine.conf
+# Thermal engine (thermal-engine.conf from XQ-AT42 58.0.A.4.531)
+vendor/etc/thermal-engine.conf|87e8b91f17b0c2910e85875bd37210d5c63de813
 
 # Touchscreen firmware
 vendor/firmware/touch_module_id_0x83.img
 
-# WiFi firmware
-vendor/bin/cnss-daemon
-vendor/etc/wifi/bdwlan.e16
-vendor/etc/wifi/bdwlan.e17
-vendor/etc/wifi/bdwlan.elf
+# WiFi firmware (cnss-daemon from XQ-AT42 58.0.A.4.531: safer Wi-Fi calibration storing and loading) (bdwlan.e16, bdwlan.e17, bdwlan.elf from XQ-AT42 58.0.A.4.531)
+vendor/bin/cnss-daemon|a30b3944a6f008bddfe9c1e18e9b2433e091874d
+vendor/etc/wifi/bdwlan.e16|572d32d1100fb303f79dc3c07e77e0fa05c42976
+vendor/etc/wifi/bdwlan.e17|572d32d1100fb303f79dc3c07e77e0fa05c42976
+vendor/etc/wifi/bdwlan.elf|572d32d1100fb303f79dc3c07e77e0fa05c42976
 
-# Other maybe needed firmware
-vendor/firmware/L-cs35l41-dsp1-spk-cali.bin
-vendor/firmware/L-cs35l41-dsp1-spk-prot.bin
-vendor/firmware/R-cs35l41-dsp1-spk-cali.bin
-vendor/firmware/R-cs35l41-dsp1-spk-prot.bin
-vendor/firmware/cs35l41-dsp1-spk-cali.wmfw
-vendor/firmware/cs35l41-dsp1-spk-prot.wmfw
-vendor/firmware/egista.b00
-vendor/firmware/egista.b01
-vendor/firmware/egista.b02
-vendor/firmware/egista.b03
-vendor/firmware/egista.b04
-vendor/firmware/egista.b05
-vendor/firmware/egista.b06
-vendor/firmware/egista.b07
-vendor/firmware/egista.mdt
-vendor/firmware/tzsecuredata.b00
-vendor/firmware/tzsecuredata.b01
-vendor/firmware/tzsecuredata.b02
-vendor/firmware/tzsecuredata.b03
-vendor/firmware/tzsecuredata.b04
-vendor/firmware/tzsecuredata.b05
-vendor/firmware/tzsecuredata.b06
-vendor/firmware/tzsecuredata.b07
-vendor/firmware/tzsecuredata.mdt
+# Other maybe needed firmware (speaker amp, fingerprint and secure data files from XQ-AT42 58.0.A.4.531; keep each set together)
+vendor/firmware/L-cs35l41-dsp1-spk-cali.bin|2060119425b1675564b3aa085ec5fb66fc8e63a4
+vendor/firmware/L-cs35l41-dsp1-spk-prot.bin|8d4b5d86e17938c8fccdc8f7acfb7b12d00002f6
+vendor/firmware/R-cs35l41-dsp1-spk-cali.bin|9d3d3bd00188e56562b77fd2d43aee04410bfcdb
+vendor/firmware/R-cs35l41-dsp1-spk-prot.bin|f7d7fc51a3d1d91da8a039e1b51b94dbc8a530ee
+vendor/firmware/cs35l41-dsp1-spk-cali.wmfw|cbc50236fe92064ece4f10dd19779078f3b94b2a
+vendor/firmware/cs35l41-dsp1-spk-prot.wmfw|bdd2b2febfcdf746894767dfcf953ea4ba22f8eb
+vendor/firmware/egista.b00|799e0dfe0ba3359ba46c3a33a946f2d1d2e12b7c
+vendor/firmware/egista.b01|cd2f655ce766a27429cac8096dd6f8643bca7093
+vendor/firmware/egista.b02|53dc5441cfde154b72d0205cf52c32e7fbbe53a5
+vendor/firmware/egista.b03|161a8f7af336b122a86ffa001133da21af9ba3c6
+vendor/firmware/egista.b04|0b5c4a691d15bce8f92bdef7426b6c77c7fe3d29
+vendor/firmware/egista.b05|ba86126777789d90a50e9a0d63be802f3b432a2a
+vendor/firmware/egista.b06|cce652cd38eb648cfb9b18303d307ea22c6342af
+vendor/firmware/egista.b07|559a8be58287e08bae1e2a9222c2d3a9077c44c6
+vendor/firmware/egista.mdt|fe02595a85c63a461a52ee30410f2aa2841637bc
+vendor/firmware/tzsecuredata.b00|3a85603111fa0465eb3a2eeddc57a9e16e1c5de6
+vendor/firmware/tzsecuredata.b01|717693f5e4da02498990a5598c408d8b8a7eea6d
+vendor/firmware/tzsecuredata.b02|9fd1fd58fb4a10e0c51e244f7b9b17ca8d3f0eba
+vendor/firmware/tzsecuredata.b03|b73bd63b8173dce23dbc41d89f500246d576a25c
+vendor/firmware/tzsecuredata.b04|7750c5d143c188025425cfe8766bc1403ac70729
+vendor/firmware/tzsecuredata.b05|d801d85bd53c14a78d28282b1e23c7c99d3cf2de
+vendor/firmware/tzsecuredata.b06|b893d3647a207eb4f60a960742ef6f90f5a78f4b
+vendor/firmware/tzsecuredata.b07|aa86bf98caf18e5c29f79fa655a5f2f14a8875ba
+vendor/firmware/tzsecuredata.mdt|910ea3ca4f46cd289f0c65c179185bd12df3ad1d
 
 # WLAN
 vendor/etc/wifi/wifi_txpower.conf
